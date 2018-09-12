@@ -1,0 +1,1 @@
+[Aquí iría el diagrama de clases]
