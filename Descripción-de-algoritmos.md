@@ -1,0 +1,1 @@
+[Descripción detallada de algoritmos desarrollados]
