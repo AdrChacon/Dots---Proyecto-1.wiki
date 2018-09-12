@@ -1,1 +1,1 @@
-[Añadir descripción]
+Se debe desarrollar un juego multijugador que consiste en una malla de puntos donde los jugadores toman turnos para unir dichos puntos. El objetivo es formar figuras geométricas para obtener puntos; si un jugador forma una o más figuras geométricas durante su turno, este obtiene puntos de acuerdo a la figura y cantidad de figuras formadas.
