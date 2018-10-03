@@ -1,1 +1,1 @@
-[Aquí iría el diagrama de clases]
+https://github.com/AdrChacon/Dots---Proyecto-1/blob/master/Imagenes%20Wiki/dcl.pdf
