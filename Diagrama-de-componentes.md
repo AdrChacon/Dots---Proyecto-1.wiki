@@ -1,1 +1,1 @@
-[DC]
+https://github.com/AdrChacon/Dots---Proyecto-1/blob/master/Imagenes%20Wiki/Diagramas.pdf
